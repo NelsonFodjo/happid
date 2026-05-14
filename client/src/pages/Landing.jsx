@@ -45,7 +45,7 @@ export default function Landing() {
             {[
               { emoji: '🎉', step: '1. Create', desc: 'Create a birthday community for your group in seconds.' },
               { emoji: '🔗', step: '2. Share', desc: 'Share the invite link or QR code with your group members.' },
-              { emoji: '🎊', step: '3. Celebrate', desc: 'Everyone's birthdays land on your Google Calendar automatically.' },
+              { emoji: '🎊', step: '3. Celebrate', desc: "Everyone's birthdays land on your Google Calendar automatically." },
             ].map(item => (
               <div key={item.step} className="card text-center hover:shadow-md transition-shadow">
                 <div className="text-5xl mb-4">{item.emoji}</div>
